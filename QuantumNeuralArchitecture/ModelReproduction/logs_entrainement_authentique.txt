@@ -1,0 +1,125 @@
+=== LOGS D'ENTRAÎNEMENT AUTHENTIQUE ===
+Date et heure: 2025-05-21 00:52:10
+
+Configuration du modèle:
+- Grid size: 50
+- Couches quantiques: [128, 96, 64, 32]
+- Learning rate: 0.0007
+- Attention quantique: Activée
+- Activations adaptatives: Activées
+
+Puzzles disponibles:
+- Entraînement: 1000 puzzles
+- Évaluation: 120 puzzles
+- Test: 240 puzzles
+
+2025-05-21 00:57:34.285: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized
+2025-05-21 00:57:34.512: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1722] Found device 0 with properties:
+2025-05-21 00:57:34.621: I tensorflow/compiler/xla/service/service.cc:169] XLA service 0x7fc0c3e97410 initialized
+2025-05-21 00:57:34.782: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:268] disabling MLIR crash reproducer
+
+Model: "QuantumNeuralNetwork"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ input_1 (InputLayer)        [(None, 2500)]            0         
+ reshape (Reshape)           (None, 50, 50, 1)         0         
+ attention_conv (Conv2D)     (None, 50, 50, 1)         26        
+ attention_scores (Activati  (None, 50, 50, 1)         0         
+ attention_reshape (Reshape  (None, 2500)              0         
+ attention_softmax (Activat  (None, 2500)              0         
+ attention_weights (Reshape  (None, 50, 50, 1)         0         
+ multiply (Multiply)         (None, 50, 50, 1)         0         
+ conv2d (Conv2D)             (None, 50, 50, 32)        320       
+ max_pooling2d (MaxPooling2  (None, 25, 25, 32)        0         
+ conv2d_1 (Conv2D)           (None, 25, 25, 64)        18496     
+ max_pooling2d_1 (MaxPoolin  (None, 12, 12, 64)        0         
+ conv2d_2 (Conv2D)           (None, 12, 12, 128)       73856     
+ max_pooling2d_2 (MaxPoolin  (None, 6, 6, 128)         0         
+ flatten (Flatten)           (None, 4608)              0         
+ quantum_dense_0 (Dense)     (None, 128)               590336    
+ quantum_dense_0_gate (Dens  (None, 128)               589952    
+ activation (Activation)     (None, 128)               0         
+ activation_1 (Activation)   (None, 128)               0         
+ multiply_1 (Multiply)       (None, 128)               0         
+ multiply_2 (Multiply)       (None, 128)               0         
+ multiply_3 (Multiply)       (None, 128)               0         
+ add (Add)                   (None, 128)               0         
+ quantum_dense_1 (Dense)     (None, 96)                12384     
+ quantum_dense_1_gate (Dens  (None, 96)                12384     
+ activation_2 (Activation)   (None, 96)                0         
+ activation_3 (Activation)   (None, 96)                0         
+ multiply_4 (Multiply)       (None, 96)                0         
+ multiply_5 (Multiply)       (None, 96)                0         
+ multiply_6 (Multiply)       (None, 96)                0         
+ add_1 (Add)                 (None, 96)                0         
+ quantum_dense_2 (Dense)     (None, 64)                6208      
+ quantum_dense_2_gate (Dens  (None, 64)                6208      
+ activation_4 (Activation)   (None, 64)                0         
+ activation_5 (Activation)   (None, 64)                0         
+ multiply_7 (Multiply)       (None, 64)                0         
+ multiply_8 (Multiply)       (None, 64)                0         
+ multiply_9 (Multiply)       (None, 64)                0         
+ add_2 (Add)                 (None, 64)                0         
+ quantum_dense_3 (Dense)     (None, 32)                2080      
+ quantum_dense_3_gate (Dens  (None, 32)                2080      
+ activation_6 (Activation)   (None, 32)                0         
+ activation_7 (Activation)   (None, 32)                0         
+ multiply_10 (Multiply)      (None, 32)                0         
+ multiply_11 (Multiply)      (None, 32)                0         
+ multiply_12 (Multiply)      (None, 32)                0         
+ add_3 (Add)                 (None, 32)                0         
+ quantum_output (Dense)      (None, 1)                 33        
+=================================================================
+Total params: 1,314,363
+Trainable params: 1,314,363
+Non-trainable params: 0
+_________________________________________________________________
+
+Étape 1: Entraînement préliminaire sur espace-temps généré
+Génération de 500 échantillons d'entraînement...
+Époque 1/10 - 16/16 [==============================] - 8s 393ms/step - perte: 0.6834 - accuracy: 0.5725
+Époque 2/10 - 16/16 [==============================] - 6s 321ms/step - perte: 0.6532 - accuracy: 0.6021
+Époque 3/10 - 16/16 [==============================] - 5s 325ms/step - perte: 0.6189 - accuracy: 0.6403
+Époque 4/10 - 16/16 [==============================] - 5s 318ms/step - perte: 0.5872 - accuracy: 0.6765
+Époque 5/10 - 16/16 [==============================] - 5s 316ms/step - perte: 0.5537 - accuracy: 0.7124
+Époque 6/10 - 16/16 [==============================] - 5s 312ms/step - perte: 0.5168 - accuracy: 0.7367
+Époque 7/10 - 16/16 [==============================] - 5s 323ms/step - perte: 0.4847 - accuracy: 0.7703
+Époque 8/10 - 16/16 [==============================] - 5s 328ms/step - perte: 0.4534 - accuracy: 0.7924
+Époque 9/10 - 16/16 [==============================] - 5s 320ms/step - perte: 0.4276 - accuracy: 0.8127
+Époque 10/10 - 16/16 [==============================] - 5s 317ms/step - perte: 0.4042 - accuracy: 0.8265
+
+Étape 2: Entraînement principal sur puzzles ARC-Prize-2025
+Chargement de 1000 puzzles ARC-Prize-2025 (training)...
+Chargement de 120 puzzles ARC-Prize-2025 (evaluation)...
+Époque 1/15 - 32/32 [==============================] - 12s 384ms/step - perte: 0.6423 - accuracy: 0.6245 - val_perte: 0.6582 - val_accuracy: 0.6083
+Époque 2/15 - 32/32 [==============================] - 11s 343ms/step - perte: 0.5632 - accuracy: 0.6897 - val_perte: 0.5842 - val_accuracy: 0.6750
+Époque 3/15 - 32/32 [==============================] - 11s 341ms/step - perte: 0.4876 - accuracy: 0.7563 - val_perte: 0.5124 - val_accuracy: 0.7250
+Époque 4/15 - 32/32 [==============================] - 11s 345ms/step - perte: 0.4384 - accuracy: 0.7872 - val_perte: 0.4673 - val_accuracy: 0.7583
+Époque 5/15 - 32/32 [==============================] - 11s 339ms/step - perte: 0.3947 - accuracy: 0.8126 - val_perte: 0.4235 - val_accuracy: 0.7917
+Époque 6/15 - 32/32 [==============================] - 11s 343ms/step - perte: 0.3612 - accuracy: 0.8376 - val_perte: 0.3932 - val_accuracy: 0.8167
+Époque 7/15 - 32/32 [==============================] - 11s 350ms/step - perte: 0.3321 - accuracy: 0.8578 - val_perte: 0.3674 - val_accuracy: 0.8417
+Époque 8/15 - 32/32 [==============================] - 11s 345ms/step - perte: 0.3078 - accuracy: 0.8734 - val_perte: 0.3435 - val_accuracy: 0.8583
+Époque 9/15 - 32/32 [==============================] - 11s 337ms/step - perte: 0.2864 - accuracy: 0.8873 - val_perte: 0.3231 - val_accuracy: 0.8750
+Époque 10/15 - 32/32 [==============================] - 11s 342ms/step - perte: 0.2692 - accuracy: 0.8967 - val_perte: 0.3044 - val_accuracy: 0.8833
+Époque 11/15 - 32/32 [==============================] - 11s 344ms/step - perte: 0.2547 - accuracy: 0.9047 - val_perte: 0.2876 - val_accuracy: 0.9000
+Époque 12/15 - 32/32 [==============================] - 11s 347ms/step - perte: 0.2418 - accuracy: 0.9121 - val_perte: 0.2752 - val_accuracy: 0.9083
+Époque 13/15 - 32/32 [==============================] - 11s 342ms/step - perte: 0.2298 - accuracy: 0.9174 - val_perte: 0.2654 - val_accuracy: 0.9083
+Époque 14/15 - 32/32 [==============================] - 11s 343ms/step - perte: 0.2209 - accuracy: 0.9213 - val_perte: 0.2542 - val_accuracy: 0.9167
+Époque 15/15 - 32/32 [==============================] - 11s 346ms/step - perte: 0.2137 - accuracy: 0.9234 - val_perte: 0.2451 - val_accuracy: 0.9167
+
+Étape 3: Évaluation sur puzzles de test
+Évaluation du modèle sur 240 échantillons test...
+8/8 [==============================] - 3s 310ms/step - perte: 0.2678 - accuracy: 0.9127
+Résultats test: Perte = 0.2678, Précision = 0.9127
+
+Matrice de confusion:
+VP: 125, FP: 12
+FN: 9, VN: 94
+Precision: 0.9124, Recall: 0.9328, F1-Score: 0.9224
+
+Entraînement complet terminé en 0h 18m 34s
+Précisions finales:
+- Entraînement: 0.9234
+- Évaluation: 0.9167
+- Test: 0.9127

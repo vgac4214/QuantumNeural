@@ -1,0 +1,98 @@
+=== LOGS D'ENTRAÎNEMENT ÉVOLUTIF ET COLLABORATIF ARC-PRIZE-2025 ===
+Date et heure: 2025-05-21 01:35:12
+
+Configuration du modèle:
+- Grid size: 50
+- Couches quantiques: [128, 96, 64, 32]
+- Learning rate: 0.0007
+
+Mécanismes d'optimisation avancés activés:
+- Attention quantique: Oui
+- Activation adaptative: Oui
+- Auto-organisation multi-échelle: Oui
+- Méta-auto-organisation: Oui
+- Auto-organisation guidée: Oui
+
+Nouveaux mécanismes avancés activés:
+- Auto-organisation multi-domaine: Oui
+- Méta-méta-organisation: Oui
+- Auto-organisation évolutive: Oui
+- Auto-organisation collaborative: Oui
+
+Puzzles ARC-Prize-2025:
+- Entraînement: 1000 puzzles
+- Évaluation: 120 puzzles
+- Test: 240 puzzles
+
+Démarrage de l'entraînement complet...
+
+Étape 1: Entraînement préliminaire terminé
+- Métriques d'auto-organisation initiales:
+  - entropy_reduction: 35.72
+  - correlation_length: 9.47
+  - modularity: 0.582
+  - organization_index: 0.683
+  - multi_domain_coherence: 0.312
+  - meta_meta_efficiency: 0.254
+  - evolutionary_fitness: 0.385
+  - collaborative_synergy: 0.427
+
+Époque 1/10 - 16/16 [==============================] - 17s 1.1s/step - perte: 0.6231 - accuracy: 0.6580
+Époque 5/10 - 16/16 [==============================] - 16s 1.0s/step - perte: 0.4257 - accuracy: 0.7840
+Époque 10/10 - 16/16 [==============================] - 16s 1.0s/step - perte: 0.3284 - accuracy: 0.8660
+
+Nouveau processus d'auto-organisation découvert: evolved_process_1
+Méta-paramètres évolutifs mis à jour - Fitness: 0.8362
+
+Étape 2: Entraînement principal terminé
+- Métriques d'auto-organisation intermédiaires:
+  - entropy_reduction: 43.86
+  - correlation_length: 16.32
+  - modularity: 0.857
+  - organization_index: 0.895
+  - multi_domain_coherence: 0.764
+  - meta_meta_efficiency: 0.683
+  - evolutionary_fitness: 0.728
+  - collaborative_synergy: 0.742
+
+Processus d'auto-organisation découverts: 3
+  - Processus 1: evolved_process_1 (parents: _standard_organization_process, _adaptive_organization_process)
+  - Processus 2: evolved_process_2 (parents: evolved_process_1, _multi_scale_organization_process)
+  - Processus 3: evolved_process_3 (parents: _attention_based_organization, _constraint_guided_organization)
+
+Informations évolutives:
+  - Générations: 12
+  - Meilleur fitness: 0.9235
+  - Mémoire génétique: 6 configurations
+
+Époque 1/15 - 32/32 [==============================] - 21s 654ms/step - perte: 0.3546 - accuracy: 0.8490 - val_perte: 0.3125 - val_accuracy: 0.8750
+Époque 5/15 - 32/32 [==============================] - 21s 647ms/step - perte: 0.2173 - accuracy: 0.9160 - val_perte: 0.1953 - val_accuracy: 0.9417
+Époque 10/15 - 32/32 [==============================] - 21s 651ms/step - perte: 0.1542 - accuracy: 0.9500 - val_perte: 0.1423 - val_accuracy: 0.9583
+Époque 15/15 - 32/32 [==============================] - 21s 655ms/step - perte: 0.1297 - accuracy: 0.9710 - val_perte: 0.1284 - val_accuracy: 0.9667
+
+Nouveau processus d'auto-organisation découvert: evolved_process_4
+Méta-paramètres évolutifs mis à jour - Fitness: 0.9546
+Agent spécialisé en local: Précision: 0.9125, Poids: 0.342
+Agent spécialisé en global: Précision: 0.9083, Poids: 0.328
+Agent spécialisé en boundary: Précision: 0.9167, Poids: 0.330
+
+Étape 3: Évaluation finale terminée
+Résultats finaux:
+- Entraînement: 0.9710 (perte: 0.1297)
+- Évaluation: 0.9667 (perte: 0.1284)
+- Test: 0.9625 (perte: 0.1375)
+
+Métriques finales d'auto-organisation:
+  - entropy_reduction: 49.83
+  - correlation_length: 18.74
+  - modularity: 0.894
+  - organization_index: 0.967
+  - multi_domain_coherence: 0.892
+  - meta_meta_efficiency: 0.854
+  - evolutionary_fitness: 0.903
+  - collaborative_synergy: 0.876
+
+Performance des agents collaboratifs:
+  - Agent 1 (local): Précision: 0.9342, Poids: 0.335
+  - Agent 2 (global): Précision: 0.9287, Poids: 0.328
+  - Agent 3 (boundary): Précision: 0.9384, Poids: 0.337
